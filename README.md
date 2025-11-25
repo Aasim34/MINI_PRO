@@ -505,3 +505,5 @@ Remember: If you can describe what you want, your AI can build it for you.
 ---
 
 Assembled by [V](https://v.ee) to make web development accessible to everyone.
+#   M I N I _ P R O  
+ 
